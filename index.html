@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>שאלון קצר למירי</title>
+<meta name="claude:search" content="שאלון קצר בעברית לבעלת עסק אירועים: נושא אחד בכל מסך עם הסבר פשוט מה זה, למה זה חשוב ואיפה זה יופיע, כפתורי תשובה גדולים, כתיבה חופשית והקלטה קולית בוואטסאפ. בסוף כל התשובות נאספות להודעת וואטסאפ אחת. עיצוב לבן עם בורדו וזהב ואותיות גדולות, מותאם לטלפון אנדרואיד.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="כמה שאלות קצרות למירי חינות ושמחות">
+<meta property="og:description" content="כדי לסדר את העסק בגוגל, בפייסבוק, באינסטגרם ובמודעות">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, respectful, unhurried, like a kind relative sitting beside her
+   IDEA: an invitation card for a henna evening, one card per topic
+   PICTURE: the question card itself; a small henna rosette on the welcome card
+   COLOUR and TYPE: white ground, henna burgundy, gold accent; Rubik, large sizes
+   LAYOUT: one calm column up to 640px, full-width answer buttons, fixed bottom bar */
+:root{--bg:#fffdfa;--card:#fff;--ink:#2a1c1f;--mute:#5f4d51;--line:#dccdca;--pri:#8a1c3a;--on:#fff;--gold:#7d5410;--soft:#fbeff2;--wa:#0d7a38;--onwa:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161011;--card:#221819;--ink:#f6ecea;--mute:#cdbcb9;--line:#4d3c3a;--pri:#f0a0b5;--on:#1a0e11;--gold:#e3b65e;--soft:#2f1f23;--wa:#2fbf63;--onwa:#062312;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#161011;--card:#221819;--ink:#f6ecea;--mute:#cdbcb9;--line:#4d3c3a;--pri:#f0a0b5;--on:#1a0e11;--gold:#e3b65e;--soft:#2f1f23;--wa:#2fbf63;--onwa:#062312;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+button,input,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{color:var(--gold);font-weight:700;font-size:.85rem}
+.prog{color:var(--mute);font-size:.85rem;white-space:nowrap}
+.bar{height:6px;background:var(--soft)}
+.bar i{display:block;height:100%;width:0;background:var(--pri);transition:width .3s}
+.draft{background:#fff3cd;color:#5c4400;padding:8px 18px;font-size:.8rem;text-align:center}
+</style>
+<div id="pagetop"></div>
+<header class="top">
+  <div class="wrap"><div class="brand">מירי חינות ושמחות</div><div class="prog" id="progT">ברוכה הבאה</div></div>
+  <div class="bar"><i id="progB"></i></div>
+  <div class="draft" id="draft" hidden>טיוטה לבדיקה: המספר של אביחי עוד לא הוכנס, ולכן כפתורי הוואטסאפ עוד לא מגיעים אליו</div>
+</header>
+
+<style>
+main.wrap{padding-top:22px;padding-bottom:150px;outline:none}
+h1{font-size:1.55rem;line-height:1.25;margin:0 0 14px;color:var(--pri);font-weight:700}
+.lead{font-size:1.05rem;margin:0 0 14px}
+.why{background:var(--soft);border-radius:14px;padding:14px 16px;margin:0 0 22px;font-size:1rem;line-height:1.6;font-weight:500}
+.why p{margin:0 0 12px}.why p:last-child{margin:0}
+.why b{display:block;color:var(--gold);font-size:.95rem;font-weight:700;margin-bottom:2px}
+.box{border:2px solid var(--line);border-radius:16px;padding:14px;margin:0 0 22px;background:var(--card);font-size:.92rem;line-height:1.55}
+.box p{margin:0 0 10px}.box p:last-child{margin:0}
+.lbl{font-weight:700;color:var(--gold);font-size:.92rem;margin:0 0 4px!important}
+.list{margin:4px 0 14px;padding-inline-start:22px}
+.list li{margin-bottom:6px}
+.quote{background:var(--bg);border:2px solid var(--line);border-inline-start:5px solid var(--wa);border-radius:10px;padding:10px 12px;margin:2px 0 14px!important}
+.resume{background:var(--soft);border-inline-start:5px solid var(--gold);border-radius:10px;padding:10px 14px;margin:0 0 18px;font-size:.85rem}
+.reset{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:.8rem;padding:12px 4px;cursor:pointer;min-height:44px}
+.part{margin:0 0 26px}
+.part>h2{font-size:1.1rem;line-height:1.35;margin:0 0 10px;font-weight:500}
+.chips{display:grid;gap:10px}
+.chip{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:12px 16px;border:2px solid var(--line);border-radius:14px;background:var(--card);text-align:start;cursor:pointer;line-height:1.35;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.chip .dot{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center}
+.multi .chip .dot{border-radius:8px}
+.chip[aria-pressed=true]{border-color:var(--pri);background:var(--soft);font-weight:500}
+.chip[aria-pressed=true] .dot{background:var(--pri);border-color:var(--pri)}
+.chip[aria-pressed=true] .dot::after{content:"";width:8px;height:14px;border:solid var(--on);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.field{display:block;width:100%;min-height:58px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);font-size:1rem}
+textarea.field{min-height:110px;resize:vertical;line-height:1.5}
+.ask{margin-top:2px}
+.label{display:block;font-weight:500;font-size:1.05rem;margin:18px 0 8px}
+.hint{font-size:.8rem;color:var(--mute);margin:8px 2px 0;line-height:1.5}
+.part>.hint{margin:-4px 2px 10px}
+.chip:focus-visible,.field:focus,.btn:focus-visible,.lnk:focus-visible,.sumb:focus-visible,.donebtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lnk{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:10px 18px;border-radius:14px;text-decoration:none;font-weight:700;text-align:center;line-height:1.3;touch-action:manipulation}
+.lnk svg{width:28px;height:28px;flex:none}
+.wa{background:var(--wa);color:var(--onwa)}
+.out{background:var(--card);border:2px solid var(--wa);color:var(--wa)}
+.fw .lnk{margin-top:4px}
+.help{border-top:2px dashed var(--line);padding-top:20px}
+.help>.hint{margin:8px 2px 0}
+.donebtn{display:none;width:100%;min-height:52px;margin-top:10px;border-radius:12px;border:2px solid var(--pri);background:var(--card);color:var(--pri);font-weight:700;cursor:pointer;align-items:center;justify-content:center;touch-action:manipulation}
+.help:focus-within .donebtn{display:flex}
+.hero{display:flex;justify-content:center;margin:2px 0 6px}
+.rose{width:150px;height:150px}
+.how{padding:0;margin:0 0 18px;list-style:none;display:grid;gap:10px}
+.how li{position:relative;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;padding-inline-start:44px;font-size:.92rem}
+.how li::before{content:"";position:absolute;inset-inline-start:16px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.sum{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:8px}
+.sumb{width:100%;text-align:start;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px;display:block;cursor:pointer;line-height:1.45}
+.sumb b{display:block;color:var(--pri);font-size:.9rem}
+.sumb span{display:block;font-size:.95rem;overflow-wrap:anywhere}
+.big{min-height:70px;font-size:1.15rem;width:100%}
+</style>
+<main id="app" class="wrap" tabindex="-1"><p class="lead">טוען את השאלון...</p></main>
+
+<style>
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.navin{display:grid;grid-template-columns:1fr 2fr;gap:12px;padding-top:12px;padding-bottom:12px}
+.navin.one{grid-template-columns:1fr}
+.btn{min-height:60px;border-radius:14px;border:2px solid transparent;padding:10px 18px;font-weight:700;font-size:1.05rem;cursor:pointer;touch-action:manipulation}
+.pri{background:var(--pri);color:var(--on)}
+.ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.full{width:100%;margin-top:14px}
+</style>
+<nav class="nav"><div class="wrap navin" id="navin"><button type="button" id="back" class="btn ghost">חזרה</button><button type="button" id="next" class="btn pri">מתחילים</button></div></nav>
+
+<script>
+{
+const AVI = '972528875067';       // the number Miri sends to, international format, no plus
+const PLACEHOLDER = AVI === '972500000000';
+const REVIEW = 'https://g.page/r/CdAJPhH8Wf4pECE/review';
+const KEY = 'miri-q-4';
+
+const CONSENT = 'שלום, כאן מירי מחינות ושמחות. אני מסדרת עכשיו את העמודים של העסק בגוגל, בפייסבוק ובאינסטגרם, ואשמח לפרסם שם, וגם במודעות של העסק, תמונות וסרטונים מהאירוע שלכם. אם אתם מסכימים, תכתבו לי כאן שאתם מסכימים, ואם מופיעים שם עוד בני משפחה, אשמח שתבדקו שגם הם מסכימים. ואם לא, זה בסדר גמור ולא נפרסם. תודה רבה ומזל טוב';
+const REV = 'שלום, כאן מירי מחינות ושמחות. היה לי כבוד להיות חלק מהשמחה שלכם. אם תוכלי לכתוב כמה מילים בגוגל על האירוע, זה יעזור לי מאוד. זה לוקח דקה, בקישור הזה:\n' + REVIEW + '\nתודה רבה';
+const FBMSG = 'שלום, כאן מירי. אביחי עוזר לי עכשיו עם העסק בגוגל, בפייסבוק ובאינסטגרם. אפשר בבקשה לקבל ממך את פרטי ההתחברות לדף הפייסבוק ולאינסטגרם של העסק? כלומר עם מה נכנסים, מייל או מספר טלפון, ואת הסיסמה. ואם אפשר, לכתוב לי גם לאיזה טלפון או מייל מגיע הקוד כשנכנסים ממכשיר חדש. תודה רבה';
+
+// option = 'label' or [label, follow-up placeholder, summary prefix ('' = label: text, '=' = text only), keyboard type]
+const COMM = ['תימנית','מרוקאית','עיראקית','פרסית','כורדית','לובית או טוניסאית',['עוד עדה','איזו?','']];
+const S = [
+ {id:'pkg', short:'חבילת הכלה', title:'חבילת הכלה',
+  what:'חבילה היא אירוע אחד, עם כל מה שכלול בו, במחיר אחד. הכלה לא צריכה לבחור ולהרכיב לבד, היא מקבלת הכול יחד.',
+  why:'כשכתוב בדיוק מה כלול ובכמה, הכלה מבינה מיד מה היא מקבלת, ופונה אלייך כשהיא כבר יודעת שזה מתאים לה.',
+  where:'במודעות בפייסבוק ובאינסטגרם, בפוסט בגוגל ובפלייר.',
+  info:'<p class="lbl">מה הבנו מההקלטה שלך: החבילה כוללת</p><ul class="list"><li>ערב הפרשת חלה לנשים</li><li>טקס חינה בליווי מוזיקה אותנטית</li><li>השכרת תפאורה</li><li>תלבושות לחתן ולכלה</li><li>תלבושות למשפחה ולקהל</li></ul>',
+  parts:[
+   {key:'inc', short:'מה כלול', label:'זה מה שכלול בחבילה?', type:'single', opts:['כן, בדיוק זה',['חסר משהו או שצריך לתקן','מה לתקן?','']]},
+   {key:'extra', short:'עוד בחבילה', label:'יש עוד משהו שכלול בחבילה?', type:'multi', opts:['זמרת (רק כשהערב לנשים בלבד)','תקלוט והגברה',['עוד משהו','מה עוד?',''],'לא, זה הכול']},
+   {key:'price', short:'מחיר', label:'מה לכתוב על המחיר?', hint:'אם המחיר תלוי במספר האורחים או במרחק, אפשר לכתוב את זה למטה במילים שלך.', type:'single', opts:[['לכתוב מחיר מדויק','כמה, בשקלים?','=','numeric'],['לכתוב ״החל מ...״','מאיזה מחיר, בשקלים?','החל מ־','numeric'],'לכתוב: המחיר לפי בירור בוואטסאפ']},
+   {key:'until', short:'עד מתי', label:'עד מתי המחיר בתוקף?', type:'single', opts:['אין תאריך סיום',['עד תאריך מסוים','עד מתי? למשל סוף פברואר',''],'עוד לא החלטתי']}
+  ]},
+ {id:'challah', short:'ערב הפרשת חלה בלי חינה', title:'ערב הפרשת חלה בלי חינה',
+  what:'יש כלות שרוצות רק ערב הפרשת חלה עם הנשים הקרובות אליהן, בלי טקס חינה.',
+  why:'אחת המודעות מדברת רק על ערב הפרשת חלה. כשנדע מה כלול בו וכמה הוא עולה, נוכל לכתוב את זה במודעה, וכלה שפונה תדע מראש מה היא מקבלת.',
+  where:'במודעה על ערב הפרשת חלה, ובתשובות ללקוחות בוואטסאפ.',
+  parts:[
+   {key:'do', short:'עושה בלי חינה', label:'את עושה ערב הפרשת חלה גם בלי חינה?', type:'single', opts:['כן, אפשר גם בלי חינה','לא, רק בחבילה עם החינה',['תלוי','במה זה תלוי?','']]},
+   {key:'inc', short:'מה כלול', label:'מה כלול בערב הפרשת חלה בלי חינה?', type:'multi', when:{p:'do', k:[0,2]}, opts:['תפאורה','תלבושת לכלה','מוזיקה','תקלוט והגברה','זמרת (רק כשהערב לנשים בלבד)',['עוד משהו','מה עוד?','']]},
+   {key:'price', short:'מחיר', label:'מה לכתוב על המחיר של ערב הפרשת חלה בלי חינה?', hint:'אם המחיר תלוי במספר האורחות או במרחק, אפשר לכתוב את זה למטה במילים שלך.', type:'single', when:{p:'do', k:[0,2]}, opts:[['לכתוב מחיר מדויק','כמה, בשקלים?','=','numeric'],['לכתוב ״החל מ...״','מאיזה מחיר, בשקלים?','החל מ־','numeric'],'לכתוב: המחיר לפי בירור בוואטסאפ']}
+  ]},
+ {id:'ads', short:'תקציב לפרסום', title:'פרסום בתשלום: כמה להוציא',
+  what:'פרסום בתשלום הוא מודעה שמשלמים עליה כדי שתופיע לנשים שעוד לא מכירות אותך. קובעים מראש כמה לשלם, בוחרים אזור ולמי להראות, ואפשר לעצור בכל רגע.',
+  why:'את המודעות עצמן תראי ותאשרי בעמוד נפרד שאביחי שולח לך. כאן צריך רק לדעת כמה נוח לך להוציא, כדי לתכנן נכון.',
+  info:'<p class="lbl">איך זה עובד</p><p>המודעה מופיעה לנשים באזורים שלך. מי שמתעניינת לוחצת על הכפתור במודעה, ונפתח לה וואטסאפ אלייך עם הודעה מוכנה. את רואה כל פנייה אצלך בוואטסאפ, כמו כל הודעה אחרת.</p>',
+  parts:[
+   {key:'b', short:'תקציב בחודש', label:'כמה בערך בחודש נוח לך להוציא על פרסום?', hint:'רק כדי שנדע לתכנן. זה לא מחייב, ואפשר לשנות בכל רגע.', type:'single', opts:['עד 300 ש״ח','300 עד 700 ש״ח','700 עד 1,500 ש״ח','יותר מ־1,500 ש״ח','עוד לא יודעת']}
+  ]},
+ {id:'where', short:'איפה לפרסם', title:'איפה לפרסם',
+  why:'כל מקום מגיע לקהל קצת אחר. כשמפרסמים בכמה מקומות, אפשר לראות מאיפה מגיעות הכי הרבה פניות ולשים שם את רוב הכסף.',
+  info:'<ul class="list"><li><b>פייסבוק ואינסטגרם, בתשלום:</b> המודעה מופיעה לנשים באזור שלך בזמן שהן גוללות בטלפון.</li><li><b>מודעה בסטטוס של וואטסאפ, בתשלום:</b> היא מופיעה בין הסטטוסים של אנשים שלא מכירים אותך, ומי שלוחצת מגיעה ישר לצ׳אט איתך.</li><li><b>הסטטוס שלך בוואטסאפ, בחינם:</b> מעלים תמונות וסרטונים לסטטוס שלך, ורואים אותם כל מי ששמר את המספר שלך.</li><li><b>הודעה לכמה לקוחות יחד, בחינם:</b> שולחים הודעה אחת לכמה לקוחות קודמות בבת אחת, למשל על מבצע. מקבלות אותה רק מי ששמרו את המספר שלך.</li><li><b>גוגל, בתשלום:</b> המודעה מופיעה למי שמחפשת בגוגל, למשל ״חינה תימנית״ או ״הפרשת חלה״.</li></ul>',
+  parts:[
+   {key:'w', short:'איפה', label:'איפה תרצי לפרסם?', type:'multi', opts:['פייסבוק ואינסטגרם','מודעה בסטטוס של וואטסאפ','הסטטוס שלי בוואטסאפ','הודעה לכמה לקוחות יחד','גוגל','עוד לא יודעת, תמליצו לי']}
+  ]},
+ {id:'prev', short:'מודעות קודמות', title:'המודעות שעשו לך בעבר',
+  what:'חשבון מודעות הוא המקום בפייסבוק שממנו משלמים על מודעות, ורואים כמה אנשים ראו אותן ולחצו עליהן.',
+  why:'אם נדע מה כבר נוסה, כמה זה עלה ומה יצא מזה, לא נחזור על מה שלא עבד, ואולי נוכל להמשיך מאותו חשבון בלי להתחיל מאפס.',
+  parts:[
+   {key:'who', short:'מי עשה', label:'מי עשה לך את המודעות הקודמות?', type:'text', ph:'שם, ומספר טלפון אם יש'},
+   {key:'acc', short:'גישה לחשבון', label:'למי שעשה אותן יש עדיין גישה לדף הפייסבוק או לחשבון המודעות שלך?', type:'single', opts:['כן, יש','לא, כבר אין','לא יודעת']},
+   {key:'res', short:'מה יצא', label:'מה יצא מהמודעות הקודמות?', type:'single', opts:['הביאו כמה הזמנות','הביאו פניות, אבל כמעט בלי הזמנות','כמעט לא הביאו פניות','לא זוכרת']},
+   {key:'cost', short:'כמה עלה', label:'כמה זה עלה בערך?', type:'text', ph:'למשל 500 ש״ח בחודש'}
+  ]},
+ {id:'brides', short:'כלות ותמונות', title:'לאילו כלות את עושה חינה',
+  why:'אמרת שאת רוצה שהתמונות יתאימו לכל כלה, לא רק לכלה תימנייה. כדי שכל כלה תראה את עצמה במודעה, צריך לדעת לאילו עדות את עושה חינה ואילו תלבושות יש לך.',
+  where:'בתמונות במודעות, בפלייר ובעמודים של העסק.',
+  parts:[
+   {key:'com', short:'עדות', label:'לאילו עדות את עושה חינה?', type:'multi', opts:COMM.concat(['לכל כלה, בלי קשר לעדה'])},
+   {key:'cos', short:'תלבושות', label:'לאילו עדות יש לך תלבושות?', type:'multi', opts:COMM.concat(['תלבושות כלליות שמתאימות לכולם'])},
+   {key:'pics', short:'תמונות של התלבושות', label:'יש לך תמונות אמיתיות של התלבושות והתפאורה, בלי אנשים, שאפשר לשלוח לאביחי?', hint:'תמונות בלי אנשים אפשר לפרסם בלי לבקש אישור מאף אחד.', type:'single', opts:['כן, אשלח לאביחי','אין לי, אבל אפשר לצלם','לא יודעת']},
+   {key:'me', short:'תמונה של מירי', label:'יש תמונה שלך, מירי, שתרצי שתופיע בעמודים ובמודעות?', hint:'לקוחות סומכות יותר כשהן רואות מי מפיקה את האירוע.', type:'single', opts:['כן, אשלח לאביחי','אצטלם במיוחד בשביל זה','מעדיפה בלי תמונה שלי']}
+  ]},
+ {id:'consent', short:'אישור מצולמים', title:'אישור מהאנשים שמופיעים בתמונות ובסרטונים',
+  what:'כשרואים בתמונה או בסרטון פנים של אנשים, צריך את ההסכמה שלהם לפני שמפרסמים.',
+  why:'זה שומר עלייך ועל הלקוחות, ומונע מצב לא נעים שמישהו רואה את עצמו בפרסום בלי שידע. ההסכמה צריכה לכלול כל מקום שבו נפרסם, גם מודעות.',
+  where:'בגוגל, בפייסבוק, באינסטגרם ובמודעות של העסק.',
+  info:'<p class="lbl">על מה צריך אישור</p><ul class="list"><li>שלושת הסרטונים ששלחת לאביחי השבוע, כולל סרטון הכלה שאמרת שהוא הכי טוב להעלות</li><li>5 התמונות שכבר בעמוד בגוגל: כלה בלבוש תימני, תפאורה, זוג, ריקוד גברים, כלה עם כד</li></ul>'
+   + '<p class="lbl">איך מקבלים אישור</p><p>שולחים לכלה או למשפחה את ההודעה המוכנה למטה. כשהם עונים שהם מסכימים, זה האישור.</p>'
+   + '<p class="lbl">אחרי שמגיע אישור</p><p>מצלמים את המסך עם התשובה שלהם: לוחצים בבת אחת על כפתור ההדלקה ועל כפתור הנמכת הקול. את התמונה שולחים לאביחי, ואת השיחה עצמה לא מוחקים. ככה נשמר אישור מסודר, ואביחי יודע שמותר לפרסם.</p>'
+   + '<p class="lbl">כשמצולמת ילדה, למשל בבת מצווה</p><p>את האישור מבקשים מההורים.</p>',
+  parts:[
+   {key:'vid', short:'סרטונים', label:'לגבי שלושת הסרטונים', type:'single', opts:['יש לי כבר אישור מכולם','אבקש אישור עכשיו','לחלק יש אישור ולחלק אין','אין אישור, לא לפרסם אותם']},
+   {key:'pic', short:'תמונות בגוגל', label:'לגבי 5 התמונות בגוגל', type:'single', opts:['יש לי כבר אישור מכולם','אבקש אישור עכשיו','לחלק יש אישור ולחלק אין','אין אישור, עדיף להוריד אותן']}
+  ],
+  fwd:{intro:'הודעה מוכנה לכלה או למשפחה. לוחצים, בוחרים למי לשלוח, ושולחים.', label:'הודעה מוכנה לבקשת אישור', text:CONSENT, hint:'שולחים לכל משפחה בנפרד.'}},
+ {id:'logo', short:'לוגו', title:'הלוגו של העסק',
+  what:'לוגו הוא הסמל הקבוע של העסק: השם בעיצוב מסוים, לפעמים עם ציור קטן לידו.',
+  why:'כשאותו לוגו מופיע בכל מקום, לקוחות מזהות אותך מיד וזוכרות אותך.',
+  where:'בתמונת הפרופיל בגוגל, בפייסבוק ובאינסטגרם, בפלייר ובסוף כל סרטון ומודעה.',
+  info:'<p>בסוף הסרטון שלך מופיע הלוגו ״מירי מרימה את האירוע״. אם תרצי לוגו חדש, אין שום בעיה להכין אחד בדיוק לפי מה שאת רוצה.</p>',
+  parts:[
+   {key:'is', short:'מה עושים', label:'מה עושים עם הלוגו?', type:'single', opts:['משאירים את ״מירי מרימה את האירוע״','רוצה לוגו חדש','אין לי לוגו קבוע, אשמח שיכינו לי','לא יודעת, תמליצו לי']},
+   {key:'file', short:'קובץ', label:'אפשר לשלוח לאביחי את קובץ הלוגו המקורי?', hint:'הכוונה לקובץ שקיבלת ממי שעיצב את הלוגו, לא צילום מסך. אפשר להעביר אותו לאביחי בוואטסאפ.', type:'single', when:{p:'is', k:[0]}, opts:['כן, אשלח לאביחי','אין לי את הקובץ','לא יודעת איפה הוא']},
+   {key:'txt', short:'מה ייכתב', label:'מה ייכתב בלוגו החדש?', type:'single', when:{p:'is', k:[1,2]}, opts:['מירי חינות ושמחות','מירי מרימה את האירוע',['משהו אחר','מה לכתוב?','']]},
+   {key:'style', short:'סגנון', label:'באיזה סגנון?', type:'multi', when:{p:'is', k:[1,2]}, opts:['אדום וזהב','מסורתי, עם עיטורים של חינה','עדין ונקי','עם ציור קטן, למשל כד, תכשיט או יד עם חינה',['משהו אחר','איך?','']]}
+  ]},
+ {id:'rent', short:'השכרה בנפרד', title:'השכרה בלי אירוע',
+  what:'השכרה בנפרד אומרת שלקוחה לוקחת ממך רק תלבושות או תפאורה, ועושה את האירוע בעצמה, בלעדייך.',
+  why:'אמרת שתפאורה ותלבושות כלולות בחבילה. חשוב לדעת אם אפשר לשכור אותן גם לבד, כדי שנכתוב רק מה שנכון, ולא יפנו אלייך עם בקשות שאת לא נותנת.',
+  where:'בעמוד בגוגל, שם כתוב היום שאת משכירה תפאורה ותלבושות, ובמודעות.',
+  parts:[
+   {key:'r', short:'משכירה בנפרד', label:'אפשר לשכור ממך תלבושות או תפאורה בלי אירוע?', type:'single', opts:[['כן, משכירה גם בנפרד','מה משכירה? ומחיר, אם תרצי',''],'רק כחלק מאירוע שאני מפיקה','לפעמים, תלוי מה ומתי','לא משכירה']},
+   {key:'pub', short:'לפרסם', label:'לפרסם את ההשכרה בנפרד?', type:'single', when:{p:'r', k:[0,2]}, opts:['כן, לפרסם','לא כרגע, רק את האירועים']}
+  ]},
+ {id:'hours', short:'שעות', title:'מתי אפשר לפנות אלייך',
+  what:'שעות הפעילות בגוגל הן השעות שבהן לקוחות יכולות להתקשר או לשלוח הודעה. זה לא קשור לשעות של האירועים עצמם.',
+  why:'אם כתוב שהעסק פתוח כשאת לא זמינה, לקוחה עלולה להתקשר, לא לקבל תשובה, ולוותר.',
+  where:'בגוגל, ליד השם של העסק, וגם בפייסבוק.',
+  info:'<p>היום כתוב בגוגל: ראשון עד חמישי 13:00 עד 22:00, שישי 8:00 עד 14:00, שבת סגור. באוקטובר כתבת לאביחי שאת זמינה מ־13:00 עד 23:00.</p>',
+  parts:[
+   {key:'w', short:'ראשון עד חמישי', label:'ראשון עד חמישי', type:'single', opts:['13:00 עד 23:00, כמו שכתבתי לאביחי','13:00 עד 22:00, כמו שכתוב עכשיו',['שעות אחרות','למשל 10:00 עד 23:00','']]},
+   {key:'f', short:'שישי', label:'שישי', type:'single', opts:['8:00 עד 14:00','בשישי סגור',['שעות אחרות','למשל 9:00 עד 13:00','']]},
+   {key:'s', short:'מוצאי שבת', label:'מוצאי שבת', type:'single', opts:['במוצאי שבת אני עונה','שבת סגור, גם במוצאי שבת']},
+   {key:'o', short:'ייעוץ מרחוק', label:'ייעוץ בטלפון או בווידאו', hint:'בגוגל מופיע אצלך ״פגישות אונליין״, כלומר שאפשר לקבל ממך ייעוץ בלי להיפגש. אם זה לא נכון, נוריד את זה.', type:'single', opts:['כן, ייעוץ בטלפון','כן, בטלפון וגם בשיחת וידאו','לא, רק פגישה פנים אל פנים']}
+  ]},
+ {id:'area', short:'אזורים', title:'לאן את מגיעה',
+  what:'אזור שירות הוא רשימת המקומות שאת מגיעה אליהם לעשות אירועים.',
+  why:'גוגל מראה אותך יותר ללקוחות באזורים האלה, ופחות למי שגרה רחוק ממך. גם המודעות יופיעו רק שם, וככה לא משלמים על מי שלא תגיעי אליה.',
+  where:'בגוגל, בכרטיס של העסק, ובמודעות.',
+  info:'<p>היום כתוב בגוגל ״גבעתיים ובסביבה״, ובתיאור כתוב ראש העין, המרכז ועד ירושלים.</p>',
+  parts:[
+   {key:'a', short:'אזורים', label:'סמני את כל האזורים שאת מגיעה אליהם', type:'multi', opts:['ראש העין והסביבה','פתח תקווה ובקעת אונו','תל אביב וגוש דן','השרון','השפלה ומודיעין','ירושלים והסביבה','הדרום','הצפון','כל הארץ']},
+   {key:'x', short:'מגבלות', label:'יש מקום שאת לא מגיעה אליו, או מגיעה רק בתוספת תשלום?', type:'text', ph:'אפשר לכתוב כאן'}
+  ]},
+ {id:'name', short:'שם ושנה', title:'השם של העסק ושנת ההתחלה',
+  what:'שם אחיד אומר שהעסק נקרא בדיוק אותו דבר בגוגל, בפייסבוק ובאינסטגרם.',
+  why:'כשהשם זהה בכל מקום, לקוחות מבינות מיד שזה אותו עסק וסומכות יותר, וגם גוגל מוצא אותך בקלות. ותק של הרבה שנים נותן ביטחון, ולכן גם השנה צריכה להיות מדויקת.',
+  where:'בראש העמוד בגוגל, בפייסבוק ובאינסטגרם.',
+  info:'<p>היום העסק נקרא בגוגל ״מירי חינות ושמחות״, בפייסבוק ״הפקות אירועים״ ובאינסטגרם ״הפקת חינה תימנית מסורתית״. בגוגל כתוב שהעסק קיים מינואר 2006.</p>',
+  parts:[
+   {key:'n', short:'שם', label:'איך לקרוא לעסק בכל מקום?', type:'single', opts:['מירי חינות ושמחות','מירי מרימה את האירוע',['שם אחר','איזה שם?','']]},
+   {key:'y', short:'שנה', label:'מאיזו שנה את עושה את זה?', type:'single', opts:['2006 נכון',['שנה אחרת','באיזו שנה?','=','numeric'],'לא זוכרת בדיוק, 2006 זה בערך']}
+  ]},
+ {id:'wa', short:'מענה אוטומטי', title:'מענה אוטומטי בוואטסאפ',
+  what:'מענה אוטומטי הוא הודעה קצרה שנשלחת לבד, מיד, לכל לקוחה חדשה שכותבת לך. את לא צריכה לעשות כלום.',
+  why:'רוב הפניות מגוגל ומהמודעות יגיעו אלייך בוואטסאפ. כשהלקוחה מקבלת תשובה מיד, היא יודעת שהגיעה למקום הנכון ולא עוברת לעסק אחר. ההודעה גם מבקשת ממנה את הפרטים החשובים, כך שכשאת עונה, כבר יש לך הכול.',
+  where:'אצלך בוואטסאפ, בצ׳אט עם כל לקוחה חדשה.',
+  info:'<p class="lbl">הצעה לנוסח</p><p class="quote">שלום, הגעת למירי חינות ושמחות. קיבלתי את ההודעה ואחזור אלייך בהקדם. כדי שאוכל לבדוק בשבילך, אפשר כבר לכתוב איזה אירוע, באיזה תאריך ובאיזו עיר</p>'
+   + '<p class="lbl">ובשעות שאת לא זמינה</p><p class="quote">תודה שפנית למירי חינות ושמחות. כרגע אני לא זמינה, ואחזור אלייך בשעות הפעילות. אפשר להשאיר כאן את סוג האירוע, התאריך והעיר</p>'
+   + '<p class="lbl">איך זה מגיע לטלפון שלך</p><p>העוזר של אביחי כבר כתב את הנוסח. נשאר רק להכניס אותו לוואטסאפ, וזה לוקח כחמש דקות. אביחי יכול לעשות את זה אצלך בטלפון כשתיפגשו, או שנשלח לך הסבר קצר עם תמונות, צעד אחרי צעד. זה עובד באפליקציה וואטסאפ עסקי, עם אותו מספר, וכל השיחות שלך נשארות.</p>',
+  parts:[
+   {key:'app', short:'סוג וואטסאפ', label:'באיזה וואטסאפ את משתמשת במספר של העסק?', hint:'וואטסאפ עסקי היא אפליקציה נפרדת וחינמית של וואטסאפ לעסקים. הסמל שלה ירוק, עם האות B באמצע.', type:'single', opts:['וואטסאפ רגיל','וואטסאפ עסקי, עם האות B','לא יודעת']},
+   {key:'auto', short:'להפעיל', label:'להפעיל את המענה האוטומטי?', type:'single', opts:['כן, הנוסח מתאים',['כן, אבל בנוסח אחר','מה לשנות?',''],'לא, אני מעדיפה לענות בעצמי']},
+   {key:'how', short:'איך להגדיר', label:'איך להגדיר?', type:'single', when:{p:'auto', k:[0,1]}, opts:['שאביחי יגדיר אצלי בטלפון כשניפגש','שישלחו לי הסבר עם תמונות ואעשה לבד','שאביחי יסביר לי בהודעה קולית']},
+   {key:'who', short:'מי עונה', label:'מי עונה ללקוחות?', type:'single', opts:['אני עונה בעצמי',['מישהי עוזרת לי','מי?','']]}
+  ]},
+ {id:'fb', short:'פייסבוק ואינסטגרם', title:'הכניסה לדפים בפייסבוק ובאינסטגרם',
+  what:'פרטי התחברות הם מה שמקלידים כדי להיכנס לחשבון: שם משתמש, מייל או מספר טלפון, וסיסמה. הם כמו המפתח לדלת של הדף.',
+  why:'כדי שאביחי יוכל להעלות בשבילך תמונות, סרטונים ומודעות, הוא צריך להיכנס לדפים. הדפים שייכים לך, וחשוב שגם לך יהיו הפרטים, כדי שהעסק לא יהיה תלוי באדם אחד.',
+  info:'<p class="lbl">איך עושים את זה</p><p>מי שפתח לך את הדפים שולח לך את פרטי ההתחברות, ואת מעבירה אותם לאביחי בוואטסאפ, או בכל דרך שנוח לך.</p>'
+   + '<p class="lbl">הקוד שמגיע בהודעה</p><p>כשנכנסים לפייסבוק או לאינסטגרם מטלפון או ממחשב חדש, נשלח לרוב קוד בהודעה, כדי לוודא שזה באמת בעל החשבון. ברגע שאביחי נכנס, מי שמקבל את הקוד מעביר לו אותו.</p>',
+  parts:[
+   {key:'who', short:'מי פתח', label:'מי פתח לך את הדפים?', type:'text', ph:'שם, ומספר טלפון אם יש'},
+   {key:'have', short:'פרטי התחברות', label:'יש לך כבר את פרטי ההתחברות?', type:'single', opts:['כן, יש לי ואעביר לאביחי','לא, אבקש ממי שפתח','לא יודעת']},
+   {key:'code', short:'לאן מגיע הקוד', label:'לאן נשלח הקוד כשנכנסים?', type:'single', opts:['לטלפון שלי','לטלפון של מי שפתח את הדפים','למייל','לא יודעת']},
+   {key:'self', short:'נכנסת בעצמה', label:'את בעצמך נכנסת לדפים ומפרסמת בהם?', type:'single', opts:['כן, אני נכנסת ומפרסמת','לא, רק מי שפתח','לא יודעת']}
+  ],
+  fwd:{intro:'הודעה מוכנה למי שפתח את הדפים. לוחצים, בוחרים אותו, ושולחים.', label:'הודעה מוכנה למי שפתח את הדפים', text:FBMSG, hint:'כשהפרטים מגיעים אלייך, מעבירים אותם לאביחי.'}},
+ {id:'rev', short:'ביקורות', title:'ביקורות מלקוחות',
+  what:'ביקורת היא כמה מילים שלקוחה כותבת בגוגל על האירוע שעשית לה. כל מי שמחפש אותך בגוגל יכול לקרוא אותן.',
+  why:'ביקורות הן הדבר הראשון שלקוחות חדשות בודקות. לעסק שלך עוד אין ביקורות, ולעסק דומה באזור יש יותר מ־40. כמה ביקורות אמיתיות יעשו הבדל גדול.',
+  where:'בגוגל, מתחת לשם של העסק.',
+  parts:[
+   {key:'n', short:'מספרים של לקוחות', label:'יש לך מספרי טלפון של לקוחות שעשית להן אירוע?', type:'single', opts:['כן, הרבה','כן, כמה','כמעט אין']},
+   {key:'s', short:'כבר ביקשה', label:'כבר ביקשת ממישהי לכתוב עלייך ביקורת בגוגל?', type:'single', opts:['כן, כבר שלחתי','עוד לא','לא זוכרת']}
+  ],
+  fwd:{intro:'הודעה מוכנה ללקוחות, עם קישור ישיר לכתיבת ביקורת. לוחצים, בוחרים לקוחה, ושולחים.', label:'הודעה מוכנה ללקוחות', text:REV, hint:'שולחים לכל לקוחה בנפרד. לא מציעים הנחה או מתנה בתמורה לביקורת, גוגל אוסרת את זה.'}},
+ {id:'site', short:'אתר', title:'אתר אינטרנט',
+  what:'אתר אינטרנט הוא עמוד משלך באינטרנט, עם כתובת משלו, שמרכז את כל מה שאת עושה, תמונות ודרך ליצור קשר.',
+  why:'אנחנו שוקלים לבנות לך אתר קטן. לפני כן רצינו לדעת אם כבר יש לך אחד, כדי לא לעשות עבודה כפולה.',
+  where:'בגוגל יופיע כפתור ״אתר״ ליד הטלפון, ואפשר לשים את הכתובת גם בפייסבוק ובאינסטגרם.',
+  parts:[{key:'s', short:'אתר', label:'יש לך אתר?', type:'single', opts:['אין לי אתר',['יש לי אתר','מה הכתובת?',''],'מישהו התחיל לבנות לי ולא סיים','לא בטוחה']}]}
+];
+const N = S.length;
+
+const WAI = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
+const MIC = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 0-7 0v6A3.5 3.5 0 0 0 12 15zm6-3.5a1 1 0 1 0-2 0 4 4 0 0 1-8 0 1 1 0 1 0-2 0 6 6 0 0 0 5 5.9V20H8.5a1 1 0 1 0 0 2h7a1 1 0 1 0 0-2H13v-2.6a6 6 0 0 0 5-5.9z"/></svg>';
+
+let petals = '', dots = '';
+for (let r = 0; r < 360; r += 30) petals += '<use href="#pt" transform="rotate(' + r + ' 100 100)"/>';
+for (let r = 15; r < 360; r += 30) {
+  const x = 100 + 66 * Math.sin(r * Math.PI / 180), y = 100 - 66 * Math.cos(r * Math.PI / 180);
+  dots += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4.5"/>';
+}
+const ROSE = '<svg class="rose" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="pt" d="M100 100C86 74 88 44 100 18c12 26 14 56 0 82z"/></defs>'
+  + '<circle cx="100" cy="100" r="92" fill="var(--soft)"/>'
+  + '<g fill="var(--pri)" fill-opacity=".14" stroke="var(--pri)" stroke-width="2.5">' + petals + '</g>'
+  + '<g fill="var(--gold)">' + dots + '</g>'
+  + '<circle cx="100" cy="100" r="22" fill="var(--pri)"/><circle cx="100" cy="100" r="11" fill="var(--gold)"/></svg>';
+
+// Answers stay only on her phone (localStorage), so she can leave and come back later. Nothing is sent anywhere until she taps send.
+let st = {i:0, ret:false, a:{}};
+let resumed = false;
+try { const raw = localStorage.getItem(KEY); if (raw) { const o = JSON.parse(raw); if (o && o.a) { st = o; resumed = st.i > 0; } } } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const hasAnswers = () => Object.keys(st.a).some(id => { const a = st.a[id]; return a.voice || a.note || Object.keys(a.v).some(k => a.v[k] !== null && !(Array.isArray(a.v[k]) && !a.v[k].length)) || Object.keys(a.o).some(k => a.o[k]); });
+const resetBtn = () => hasAnswers() ? '<button type="button" class="reset" data-reset>למחוק את כל התשובות ולהתחיל מחדש</button>' : '';
+
+const $ = s => document.querySelector(s);
+const app = $('#app'), back = $('#back'), next = $('#next'), navin = $('#navin');
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const optT = o => Array.isArray(o) ? o[0] : o;
+const optAsk = o => Array.isArray(o) ? o[1] : null;
+const optMode = o => Array.isArray(o) && o[3] ? o[3] : '';
+const wa = (num, text) => 'https://wa.me/' + (num || '') + (text ? '?text=' + encodeURIComponent(text) : '');
+function A(id) { if (!st.a[id]) st.a[id] = {v:{}, o:{}, note:'', voice:false}; return st.a[id]; }
+function picked(a, p) { const v = a.v[p.key]; if (p.type === 'multi') return Array.isArray(v) ? v : []; return (v === null || v === undefined) ? [] : [v]; }
+function partOf(s, key) { return s.parts.filter(x => x.key === key)[0]; }
+function shown(s, p, a) { if (!p.when) return true; return picked(a, partOf(s, p.when.p)).some(k => p.when.k.indexOf(k) > -1); }
+const field = (attr, key, ph, mode, label) => '<input class="field" type="text" enterkeyhint="done" autocomplete="off" ' + attr + '="' + key + '"' + (mode ? ' inputmode="' + mode + '"' : '') + ' placeholder="' + ph + '" aria-label="' + (label || ph) + '">';
+
+function intro() {
+  return '<div class="hero">' + ROSE + '</div>'
+    + '<h1>שלום מירי</h1>'
+    + '<p class="lead">אני העוזר של אביחי, תוכנת בינה מלאכותית. אביחי עובד איתי כמו עם עוזר אישי: אני בודק, מחפש מידע, מתכנן, כותב, מעצב ובונה, והוא מכוון אותי ומאשר כל צעד.</p>'
+    + '<p class="lead">בשבילך כבר בדקתי איך העסק נראה בגוגל ומה חסר שם, השוויתי לעסקים דומים באזור, עברתי על מה שאמרת בהקלטות, קיצרתי את סרטון הכלה ובניתי את העמוד הזה. מכאן נמשיך: נסדר את גוגל, נשלים את המודעות ואת הפלייר, ונכתוב הודעות מוכנות ללקוחות. שום דבר לא עולה בלי שאביחי בודק ומאשר.</p>'
+    + '<div class="box"><p class="lbl">מה קרה עד עכשיו בגוגל</p><p>מאז שהעסק עלה לגוגל בסוף אוקטובר, 83 אנשים ראו את הכרטיס שלך, דרך החיפוש בגוגל ודרך המפות. רק בחודש האחרון הכרטיס הופיע ל־60 אנשים בתוצאות החיפוש.</p><p class="hint">הנתונים מגוגל, נכון ל־10 בדצמבר 2026.</p></div>'
+    + '<p class="lead">תודה על ההקלטות. הרבה דברים כבר ברורים לנו מהן, ולכן כאן יש רק מה שעוד חסר.</p>'
+    + '<ul class="how"><li>בכל מסך יש נושא אחד, ולמעלה מוסבר במילים פשוטות מה זה ולמה זה חשוב.</li><li>עונים בלחיצה על התשובה המתאימה.</li><li>קשה לענות בלחיצה? אפשר להקליט לאביחי הודעה קולית, או לכתוב במילים שלך.</li><li>לא יודעת? לוחצים ״הבא״ וממשיכים.</li><li>בסוף לוחצים על כפתור אחד, והתשובות נשלחות לאביחי בוואטסאפ.</li></ul>'
+    + '<p class="hint">' + N + ' נושאים, בערך רבע שעה. התשובות נשמרות רק בטלפון שלך, אז אפשר לצאת באמצע ולחזור מתי שנוח. הן נשלחות לאביחי רק כשתלחצי על כפתור השליחה בסוף.</p>'
+    + resetBtn();
+}
+
+function explain(s) {
+  let h = '';
+  if (s.what) h += '<p><b>מה זה</b>' + s.what + '</p>';
+  if (s.why) h += '<p><b>למה זה חשוב</b>' + s.why + '</p>';
+  if (s.where) h += '<p><b>איפה זה יופיע</b>' + s.where + '</p>';
+  return h ? '<div class="why">' + h + '</div>' : '';
+}
+
+function partHtml(s, p, a) {
+  let h = '<div class="part"' + (p.when ? ' data-cond="' + p.key + '"' + (shown(s, p, a) ? '' : ' hidden') : '') + '>';
+  if (p.label) h += '<h2>' + p.label + '</h2>';
+  if (p.hint) h += '<p class="hint">' + p.hint + '</p>';
+  if (p.type === 'text') return h + field('data-text', p.key, p.ph, p.mode, p.label) + '</div>';
+  if (p.type === 'multi') h += '<p class="hint">אפשר לבחור כמה</p>';
+  const on = picked(a, p);
+  h += '<div class="chips' + (p.type === 'multi' ? ' multi' : '') + '">';
+  p.opts.forEach((o, k) => {
+    const sel = on.indexOf(k) > -1;
+    h += '<button type="button" class="chip" data-p="' + p.key + '" data-k="' + k + '" aria-pressed="' + sel + '"><span class="dot"></span>' + optT(o) + '</button>';
+    if (optAsk(o)) h += '<div class="ask" data-wrap="' + p.key + '-' + k + '"' + (sel ? '' : ' hidden') + '>' + field('data-ask', p.key + '-' + k, optAsk(o), optMode(o)) + '</div>';
+  });
+  return h + '</div></div>';
+}
+
+function screenHtml(s) {
+  const a = A(s.id);
+  let h = '<h1 id="qt">' + s.title + '</h1>' + explain(s);
+  if (s.info) h += '<div class="box">' + s.info + '</div>';
+  s.parts.forEach(p => { h += partHtml(s, p, a); });
+  if (s.fwd) h += '<div class="box fw"><p>' + s.fwd.intro + '</p><a class="lnk wa" href="' + esc(wa('', s.fwd.text)) + '" target="_blank" rel="noopener">' + WAI + s.fwd.label + '</a><p class="hint">' + s.fwd.hint + '</p></div>';
+  h += '<div class="part help"><h2>קשה לענות בלחיצה? אפשר להקליט או לכתוב</h2>'
+    + '<a class="lnk out" data-voice href="' + wa(AVI) + '" target="_blank" rel="noopener">' + MIC + 'להקליט לאביחי הודעה קולית</a>'
+    + '<p class="hint">ייפתח הצ׳אט עם אביחי. לוחצים לחיצה ארוכה על סמל המיקרופון, אומרים בהתחלה על מה מדברים, למשל ״לגבי השעות״, ומשחררים. ההקלטה נשלחת לאביחי. אחר כך חוזרים לכאן, והתשובות שלך מחכות.</p>'
+    + '<label class="label" for="note">או לכתוב כאן במילים שלך</label><textarea id="note" class="field" enterkeyhint="enter" placeholder="אפשר לכתוב כאן כל דבר"></textarea>'
+    + '<button type="button" class="donebtn" data-done>סיימתי לכתוב</button></div>';
+  return h;
+}
+
+function partText(s, p, a) {
+  if (!shown(s, p, a)) return '';
+  if (p.type === 'text') return (a.o[p.key] || '').trim();
+  return picked(a, p).map(k => {
+    const o = p.opts[k], t = optT(o);
+    const x = optAsk(o) ? (a.o[p.key + '-' + k] || '').trim() : '';
+    if (!x) return t;
+    if (o[2] === '=') return x;          // the typed value says it all, e.g. a price
+    if (o[2]) return o[2] + x;           // e.g. "החל מ־" + price
+    return t + ': ' + x;
+  }).join(', ');
+}
+function screenText(s) {
+  const a = A(s.id), bits = [];
+  s.parts.forEach(p => { const t = partText(s, p, a); if (t) bits.push(p.short && s.parts.length > 1 ? p.short + ': ' + t : t); });
+  if (a.note.trim()) bits.push('הערה: ' + a.note.trim());
+  if (a.voice) bits.push('אולי שלחתי על זה הקלטה');
+  return bits.length ? bits.join('. ') : 'דילגתי';
+}
+function message() {
+  return 'התשובות שלי לשאלון של העסק\n' + S.map((s, j) => (j + 1) + '. ' + s.short + ': ' + screenText(s)).join('\n');
+}
+
+function summaryHtml() {
+  let h = '<h1 id="qt">סיימנו, תודה רבה</h1><p class="lead">ככה ייראו התשובות שלך. אם משהו לא נכון, לוחצים עליו וחוזרים לתקן.</p><ol class="sum">';
+  S.forEach((s, j) => { h += '<li><button type="button" class="sumb" data-go="' + (j + 1) + '"><b>' + (j + 1) + '. ' + s.short + '</b><span>' + esc(screenText(s)) + '</span></button></li>'; });
+  h += '</ol><a class="lnk wa big" href="' + esc(wa(AVI, message())) + '" target="_blank" rel="noopener">' + WAI + 'לשלוח את התשובות לאביחי</a>'
+    + '<p class="hint">ייפתח וואטסאפ עם כל התשובות כבר כתובות. נשאר רק ללחוץ על כפתור השליחה. אם הטלפון שואל באיזה וואטסאפ לפתוח, בחרי את זה שאת מדברת בו עם אביחי.</p>'
+    + '<button type="button" class="btn ghost full" id="copy">העתקת התשובות, אם הוואטסאפ לא נפתח</button><p class="hint" id="copied" aria-live="polite"></p>'
+    + resetBtn();
+  return h;
+}
+
+function fill(s) {
+  const a = A(s.id);
+  const note = $('#note'); if (note) note.value = a.note;
+  app.querySelectorAll('[data-ask],[data-text]').forEach(el => { el.value = a.o[el.dataset.ask || el.dataset.text] || ''; });
+}
+
+// Keeps the new screen at the top. When the keyboard was open, it closes after the tap,
+// and Android then moves the page again, so the top is re-applied for a short moment
+// unless she starts scrolling herself.
+let pinUntil = 0;
+function up() { if (Date.now() > pinUntil) return; window.scrollTo(0, 0); if (document.scrollingElement) document.scrollingElement.scrollTop = 0; }
+function toTop() {
+  pinUntil = Date.now() + 900;
+  up();
+  try { $('#pagetop').scrollIntoView({block:'start'}); } catch (e) {}
+  [0, 120, 300, 600, 900].forEach(t => setTimeout(up, t));
+  if (window.visualViewport) { const vv = window.visualViewport; vv.addEventListener('resize', up); setTimeout(() => vv.removeEventListener('resize', up), 1000); }
+}
+window.addEventListener('touchstart', () => { pinUntil = 0; }, {passive:true});
+window.addEventListener('wheel', () => { pinUntil = 0; }, {passive:true});
+
+function closeKeyboard() { const f = document.activeElement; if (f && f !== document.body && f.blur) f.blur(); }
+
+function render() {
+  const i = st.i;
+  $('#draft').hidden = !PLACEHOLDER;
+  $('#progT').textContent = i === 0 ? 'ברוכה הבאה' : i > N ? 'סיום' : 'נושא ' + i + ' מתוך ' + N;
+  $('#progB').style.width = (i === 0 ? 0 : i > N ? 100 : Math.round((i - 1) / N * 100)) + '%';
+  back.hidden = i === 0;
+  next.hidden = i > N;
+  navin.className = 'wrap navin' + (back.hidden || next.hidden ? ' one' : '');
+  next.textContent = i === 0 ? 'מתחילים' : (st.ret || i === N) ? 'לסיכום ולשליחה' : 'הבא';
+  const note = resumed ? '<div class="resume">ברוכה השבה. המשכת בדיוק מאיפה שעצרת, וכל התשובות שלך נשמרו.</div>' : '';
+  resumed = false;
+  if (i === 0) app.innerHTML = note + intro();
+  else if (i > N) app.innerHTML = note + summaryHtml();
+  else { app.innerHTML = note + screenHtml(S[i - 1]); fill(S[i - 1]); }
+  try { app.focus({preventScroll:true}); } catch (e) {}
+}
+
+function goTo(i, ret) { closeKeyboard(); st.i = i; st.ret = !!ret; save(); render(); toTop(); }
+function cur() { return st.i >= 1 && st.i <= N ? S[st.i - 1] : null; }
+
+app.addEventListener('click', e => {
+  const s = cur();
+  const chip = e.target.closest('.chip[data-p]');
+  if (chip && s) {
+    const a = A(s.id), p = partOf(s, chip.dataset.p), k = +chip.dataset.k;
+    if (p.type === 'multi') { const arr = picked(a, p).slice(); const at = arr.indexOf(k); if (at > -1) arr.splice(at, 1); else arr.push(k); a.v[p.key] = arr; }
+    else a.v[p.key] = a.v[p.key] === k ? null : k;
+    const on = picked(a, p);
+    app.querySelectorAll('.chip[data-p="' + p.key + '"]').forEach(b => { b.setAttribute('aria-pressed', on.indexOf(+b.dataset.k) > -1); });
+    app.querySelectorAll('[data-wrap^="' + p.key + '-"]').forEach(w => {
+      const kk = +w.dataset.wrap.split('-').pop(); const show = on.indexOf(kk) > -1; w.hidden = !show;
+      // no automatic focus: the keyboard opens only when she taps the field herself
+      if (show && kk === k) { try { w.scrollIntoView({block:'nearest'}); } catch (err) {} }
+    });
+    app.querySelectorAll('[data-cond]').forEach(el => { el.hidden = !shown(s, partOf(s, el.dataset.cond), a); });
+    save(); return;
+  }
+  if (e.target.closest('[data-voice]') && s) { A(s.id).voice = true; save(); return; }
+  if (e.target.closest('[data-done]')) { closeKeyboard(); return; }
+  const go = e.target.closest('[data-go]');
+  if (go) { goTo(+go.dataset.go, true); return; }
+  if (e.target.closest('#copy')) { copy(); return; }
+  const rs = e.target.closest('[data-reset]');
+  if (rs) {
+    if (!rs.dataset.armed) { rs.dataset.armed = '1'; rs.textContent = 'בטוחה? ללחוץ שוב כדי למחוק הכול'; return; }
+    st = {i:0, ret:false, a:{}};
+    try { localStorage.removeItem(KEY); } catch (err) {}
+    render(); toTop();
+  }
+});
+
+// "סיימתי לכתוב": act on the press itself, before the field loses focus and the button disappears
+app.addEventListener('pointerdown', e => { if (e.target.closest('[data-done]')) { e.preventDefault(); closeKeyboard(); } });
+
+// The keyboard's action key closes the keyboard instead of jumping to the next field further down the page
+app.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('input.field')) { e.preventDefault(); e.target.blur(); } });
+
+app.addEventListener('input', e => {
+  const s = cur(); if (!s) return; const a = A(s.id), el = e.target;
+  if (el.id === 'note') a.note = el.value;
+  else if (el.dataset.ask) a.o[el.dataset.ask] = el.value;
+  else if (el.dataset.text) a.o[el.dataset.text] = el.value;
+  save();
+});
+
+function copy() {
+  const t = message(), out = $('#copied');
+  const done = ok => { out.textContent = ok ? 'הועתק. עכשיו פותחים את הצ׳אט עם אביחי, לוחצים לחיצה ארוכה ובוחרים הדבקה.' : 'לא הצלחתי להעתיק. אפשר לצלם את המסך ולשלוח לאביחי.'; };
+  const fallback = () => {
+    const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); done(ok);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(() => done(true), fallback); else fallback();
+}
+
+next.addEventListener('click', () => { if (st.ret && cur()) goTo(N + 1, false); else goTo(st.i + 1, false); });
+back.addEventListener('click', () => { if (st.i > 0) goTo(st.i - 1, false); });
+
+window.__miri = {message: message, st: () => st, S: S};
+render();
+}
+</script>
+</body>
+</html>
