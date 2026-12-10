@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תשובה להקלטות של מירי</title>
+<meta name="claude:search" content="עמוד קצר בעברית לבעלת עסק אירועים, שעונה על הקלטות קוליות שלה: מה היא ביקשה ומה הוכן, שתי מודעות לפייסבוק ולאינסטגרם כמו שייראו בטלפון, פלייר חדש לחבילת כלה והקישור לוואטסאפ שלה. ליד כל טיוטה בוחרים מאשרת או רוצה לשנות, ובסוף שולחים הכול בהודעת וואטסאפ אחת. עיצוב לבן עם בורדו וזהב ואותיות גדולות, מותאם לטלפון.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="התשובה להקלטות שלך, מירי">
+<meta property="og:description" content="המודעות והפלייר שהכנו לפי מה שביקשת">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, respectful, unhurried, like a relative sitting beside her and showing her the work
+   IDEA: the same invitation-card screens as her questionnaire, one topic per card
+   PICTURE: each draft shown inside a phone-like Facebook post, exactly as a bride will see it
+   COLOUR and TYPE: white ground, henna burgundy, gold accent, WhatsApp green for sending; Rubik, large sizes
+   LAYOUT: one calm column up to 640px, fixed bottom bar with back and next */
+:root{--bg:#fffdfa;--card:#fff;--ink:#2a1c1f;--mute:#5f4d51;--line:#dccdca;--pri:#8a1c3a;--on:#fff;--gold:#7d5410;--soft:#fbeff2;--wa:#0d7a38;--onwa:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161011;--card:#221819;--ink:#f6ecea;--mute:#cdbcb9;--line:#4d3c3a;--pri:#f0a0b5;--on:#1a0e11;--gold:#e3b65e;--soft:#2f1f23;--wa:#2fbf63;--onwa:#062312;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#161011;--card:#221819;--ink:#f6ecea;--mute:#cdbcb9;--line:#4d3c3a;--pri:#f0a0b5;--on:#1a0e11;--gold:#e3b65e;--soft:#2f1f23;--wa:#2fbf63;--onwa:#062312;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+button,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{color:var(--gold);font-weight:700;font-size:.85rem}
+.prog{color:var(--mute);font-size:.85rem;white-space:nowrap}
+.bar{height:6px;background:var(--soft)}
+.bar i{display:block;height:100%;width:0;background:var(--pri);transition:width .3s}
+</style>
+<header class="top">
+  <div class="wrap"><div class="brand">מירי חינות ושמחות</div><div class="prog" id="progT"></div></div>
+  <div class="bar"><i id="progB"></i></div>
+</header>
+
+<style>
+main.wrap{padding-top:22px;padding-bottom:150px;outline:none}
+h1{font-size:1.5rem;line-height:1.25;margin:0 0 14px;color:var(--pri);font-weight:700}
+h2{font-size:1.1rem;line-height:1.35;margin:22px 0 10px;font-weight:700;color:var(--gold)}
+.lead{font-size:1.05rem;margin:0 0 14px}
+.why{background:var(--soft);border-radius:14px;padding:14px 16px;margin:0 0 18px;font-size:1rem;line-height:1.6;font-weight:500}
+.why p{margin:0 0 12px}.why p:last-child{margin:0}
+.why b{display:block;color:var(--gold);font-size:.95rem;font-weight:700;margin-bottom:2px}
+.how{padding:0;margin:0 0 18px;list-style:none;display:grid;gap:10px}
+.how li{position:relative;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;padding-inline-start:44px;font-size:.95rem}
+.how li::before{content:"";position:absolute;inset-inline-start:16px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.hint{font-size:.85rem;color:var(--mute);margin:8px 2px 0;line-height:1.5}
+.hero{display:flex;justify-content:center;margin:2px 0 6px}
+.rose{width:140px;height:140px}
+.asked{display:grid;gap:12px;margin:0 0 18px}
+.ask{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px}
+.ask .q{color:var(--mute);font-size:.88rem;margin:0 0 4px}
+.ask .a{margin:0;font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.ask .a svg{flex:none;width:26px;height:26px;margin-top:2px}
+</style>
+
+<style>
+.post{background:#fff;color:#1c1e21;border-radius:14px;border:1px solid #dadde1;box-shadow:0 6px 22px rgba(60,10,20,.14);overflow:hidden;margin:0 0 14px;font-size:.8rem;line-height:1.45}
+.post .ph{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.post .av{width:38px;height:38px;border-radius:50%;background:#8a1c3a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.post .nm{font-weight:700;font-size:.82rem}
+.post .sp{color:#65676b;font-size:.7rem}
+.post .tx{padding:0 12px 10px;white-space:pre-line}
+.post img{display:block;width:100%;height:auto;aspect-ratio:4/5;background:#f0e6e0}
+.post .ft{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;background:#f0f2f5}
+.post .hd{font-weight:700;font-size:.8rem}
+.post .wab{display:inline-flex;align-items:center;gap:6px;background:#e4e6eb;border-radius:8px;padding:8px 12px;font-weight:700;font-size:.75rem;white-space:nowrap}
+.post .wab svg{width:18px;height:18px}
+.chat{background:#efe7dd;border-radius:14px;padding:14px;margin:0 0 18px}
+.bub{background:#d9fdd3;color:#111;border-radius:10px 2px 10px 10px;padding:10px 12px;max-width:88%;margin-inline-start:auto;font-size:.88rem;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.chat .cap{font-size:.78rem;color:#54656f;margin:0 0 8px}
+.flyer{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 22px rgba(60,10,20,.18);margin:0 0 16px;aspect-ratio:4/5;background:#3e050c}
+.story{display:block;width:62%;max-width:300px;height:auto;aspect-ratio:9/16;margin:4px auto 8px;border-radius:14px;box-shadow:0 6px 22px rgba(60,10,20,.18);background:#f0e6e0}
+.center{text-align:center}
+.link{direction:ltr;text-align:center;font-weight:700;font-size:1.25rem;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px;margin:0 0 14px;overflow-wrap:anywhere}
+</style>
+
+<style>
+.part{margin:22px 0 10px;border-top:2px dashed var(--line);padding-top:18px}
+.part>h2{margin-top:0;color:var(--ink);font-weight:500}
+.chips{display:grid;gap:10px}
+.chip{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:12px 16px;border:2px solid var(--line);border-radius:14px;background:var(--card);text-align:start;cursor:pointer;line-height:1.35;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.chip .dot{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center}
+.chip[aria-pressed=true]{border-color:var(--pri);background:var(--soft);font-weight:500}
+.chip[aria-pressed=true] .dot{background:var(--pri);border-color:var(--pri)}
+.chip[aria-pressed=true] .dot::after{content:"";width:8px;height:14px;border:solid var(--on);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.label{display:block;font-weight:500;margin:14px 0 8px}
+.field{display:block;width:100%;min-height:110px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);font-size:1rem;line-height:1.5;resize:vertical}
+.donebtn{display:none;width:100%;min-height:52px;margin-top:10px;border-radius:12px;border:2px solid var(--pri);background:var(--card);color:var(--pri);font-weight:700;cursor:pointer;align-items:center;justify-content:center}
+.fw:focus-within .donebtn{display:flex}
+.lnk{display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:10px 18px;border-radius:14px;text-decoration:none;font-weight:700;text-align:center;line-height:1.3;touch-action:manipulation;margin-top:12px}
+.lnk svg{width:28px;height:28px;flex:none}
+.wa{background:var(--wa);color:var(--onwa)}
+.out{background:var(--card);border:2px solid var(--wa);color:var(--wa)}
+.copy{width:100%;min-height:52px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:700;cursor:pointer}
+.sum{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:8px}
+.sum li{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px;line-height:1.45}
+.sum b{display:block;color:var(--pri);font-size:.9rem}
+.sum span{overflow-wrap:anywhere}
+.chip:focus-visible,.field:focus,.btn:focus-visible,.lnk:focus-visible,.copy:focus-visible,.donebtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<main id="app" class="wrap" tabindex="-1"><p class="lead">טוען...</p></main>
+
+<style>
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.navin{display:grid;grid-template-columns:1fr 2fr;gap:12px;padding-top:12px;padding-bottom:12px}
+.navin.one{grid-template-columns:1fr}
+.btn{min-height:60px;border-radius:14px;border:2px solid transparent;padding:10px 18px;font-weight:700;font-size:1.05rem;cursor:pointer;touch-action:manipulation}
+.pri{background:var(--pri);color:var(--on)}
+.ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+</style>
+<nav class="nav"><div class="wrap navin" id="navin"><button type="button" id="back" class="btn ghost">חזרה</button><button type="button" id="next" class="btn pri">מתחילים</button></div></nav>
+
+<script>
+{
+const AVI = '972528875067';
+const MIRI_LINK = 'wa.me/972556673136';
+const KEY = 'miri-answer-1';
+const WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>';
+const OK = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+const post = (img, alt, text, head) =>
+  '<div class="post" aria-label="כך המודעה תיראה בפייסבוק">'
+  + '<div class="ph"><div class="av" aria-hidden="true">מ</div><div><div class="nm">מירי חינות ושמחות</div><div class="sp">ממומן</div></div></div>'
+  + '<div class="tx">' + text + '</div>'
+  + '<img src="' + img + '" alt="' + alt + '" width="900" height="1125" loading="lazy">'
+  + '<div class="ft"><div class="hd">' + head + '</div><span class="wab">' + WA_ICON + 'שליחת הודעה</span></div></div>';
+const chat = msg => '<div class="chat"><p class="cap">מה קורה כשהכלה לוחצת? נפתח לה וואטסאפ אלייך, וההודעה הזאת כבר כתובה. היא רק לוחצת שליחה:</p><div class="bub">' + msg + '</div></div>';
+const OPTS = [['ok','מאשרת'],['fix','רוצה לשנות משהו']];
+
+const S = [
+ {short:'פתיחה', body:() =>
+  '<div class="hero"><svg class="rose" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" style="color:var(--pri)"><circle cx="60" cy="60" r="16"/><circle cx="60" cy="60" r="7" fill="currentColor"/>'
+  + [0,45,90,135,180,225,270,315].map(a => '<path transform="rotate(' + a + ' 60 60)" d="M60 42c-7-10-7-20 0-30 7 10 7 20 0 30Z"/>').join('')
+  + '</g><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 6" style="color:var(--gold)"/></svg></div>'
+  + '<h1>מירי, שמענו את ההקלטות שלך</h1>'
+  + '<p class="lead">הכנו לך את מה שביקשת: מודעות לפייסבוק ולאינסטגרם, ופלייר חדש לחבילת הכלה.</p>'
+  + '<ul class="how"><li>בכל מסך יש הסבר קצר ותמונה.</li><li>ליד כל מודעה וליד הפלייר בוחרים מאשרת, או כותבים מה לשנות.</li><li>בסוף לוחצים על כפתור אחד, והכול מגיע לאביחי בוואטסאפ.</li></ul>'
+  + '<p class="hint">זה לוקח בערך חמש דקות. אפשר לסגור ולחזור, מה שבחרת נשמר בטלפון.</p>'},
+
+ {short:'מה ביקשת', body:() =>
+  '<h1>מה ביקשת, ומה עשינו</h1>'
+  + '<div class="asked">' + [
+    ['ביקשת מודעה שנעשית בבינה מלאכותית, לפייסבוק ולאינסטגרם.','הכנו שתי מודעות, עם תמונות שנוצרו בבינה מלאכותית.'],
+    ['ביקשת שיהיה כתוב לסגירת חבילה לחצי כאן, ושלחיצה תפתח וואטסאפ אלייך עם הודעה מוכנה.','כך בדיוק. תראי את זה במודעות עצמן.'],
+    ['אמרת שהרבה כלות עושות הפרשת חלה, וביקשת לשלב אותה עם החינה ולנסות כמה מודעות.','מודעה אחת על ערב הפרשת חלה, ומודעה שנייה על החבילה עם החינה. למה דווקא ככה, במסך הבא.'],
+    ['ביקשת פלייר חדש לחבילת הכלה: אדום וזהב, כלה תימנייה וגם מרוקאית, הפרשת חלה לנשים בגדול וכל מה שכלול.','הכול נכנס. הפלייר מחכה לך בהמשך.'],
+    ['שאלת מה הקישור לוואטסאפ שלך.','יש לו מסך משלו, עם הסבר.'],
+    ['ביקשת להעלות את החבילה לגוגל.','נעלה אותה יחד עם הפלייר החדש, אחרי שתאשרי.']
+   ].map(([q,a]) => '<div class="ask"><p class="q">' + q + '</p><p class="a" style="color:var(--pri)">' + OK + '<span style="color:var(--ink)">' + a + '</span></p></div>').join('') + '</div>'},
+
+ {short:'למה שתיים', body:() =>
+  '<h1>למה שתי מודעות ולא אחת</h1>'
+  + '<div class="why"><p><b>מה זו מודעה בתשלום?</b>פרסום שפייסבוק ואינסטגרם מראים לכלות באזור שלך, גם לכאלה שעוד לא מכירות אותך. קובעים מראש כמה משלמים, ולא יותר מזה.</p>'
+  + '<p><b>למה לא לכתוב הכול במודעה אחת?</b>צדקת, הרבה יותר כלות עושות הפרשת חלה מאשר חינה. כלה שגוללת בטלפון מחליטה תוך שנייה אם המודעה בשבילה. אם כתוב בגדול גם חינה, כלה שלא רוצה חינה עלולה לחשוב שזה לא בשבילה ולהמשיך הלאה.</p></div>'
+  + '<h2>לכן הכנו שתיים</h2>'
+  + '<ul class="how"><li><b>מודעה 1:</b> רק ערב הפרשת חלה לכלה. בלבן וזהב, כי כמו שאמרת, הפרשת חלה זה בדרך כלל לבן. בסוף שלה כתוב שאפשר להוסיף חינה באותו ערב.</li>'
+  + '<li><b>מודעה 2:</b> החבילה, הפרשת חלה עם חינה ותפאורה במחיר אחד. באדום וזהב של התפאורה שלך.</li></ul>'
+  + '<div class="why"><p><b>איך נדע מה עובד?</b>מריצים את שתיהן שבוע. כל מודעה פותחת אצלך הודעה קצת אחרת, אז מכל פנייה תדעי מאיזו מודעה היא הגיעה. אחרי שבוע ממשיכים עם המודעה שהביאה יותר כלות שסגרו.</p>'
+  + '<p><b>ומה עם הכלה התימנייה והמרוקאית?</b>שתיהן בפלייר, כמו שביקשת.</p></div>'},
+
+ {short:'מודעה 1', id:'ad1', name:'מודעה 1, הפרשת חלה', body:() =>
+  '<h1>מודעה 1: ערב הפרשת חלה לכלה</h1>'
+  + '<p class="lead">ככה היא תיראה בטלפון של כלה שגוללת בפייסבוק. באינסטגרם זה נראה כמעט אותו דבר.</p>'
+  + post('img/ad-challah.jpg','מודעה בקרם וזהב: כלה ואמה מפרישות חלה, וכתוב ערב הפרשת חלה לכלה',
+     'מתחתנת בקרוב? ערב הפרשת חלה לנשים, עם כל ההפקה של מירי\nזמרת לאירועי נשים בלבד\nרוצה גם חינה באותו ערב? יש חבילה שכוללת הכל במחיר אחד',
+     'לבדיקת תאריך פנוי לחצי כאן')
+  + '<ul class="how"><li>במסגרת המקווקוות מתחת לתמונה ייכנס המחיר של ערב הפרשת חלה, אחרי שתעני בשאלון.</li></ul>'
+  + '<p class="lead">וככה היא תיראה בסטורי, כשהמודעה ממלאת את כל המסך:</p>'
+  + '<img class="story" src="img/ad-challah-story.jpg" alt="אותה מודעה בגרסה לסטורי" width="540" height="960" loading="lazy">'
+  + '<p class="hint center">למטה נשאר מקום פנוי בכוונה. שם פייסבוק ואינסטגרם מוסיפות את הכפתור לשליחת הודעה.</p>'
+  + '<div class="why"><p><b>הכפתור למטה</b>פייסבוק כותבת עליו בעצמה, ואי אפשר לשנות את המילים שעליו. לכן את המשפט שלנו כתבנו בגדול על התמונה, ממש מעל הכפתור.</p>'
+  + '<p><b>למה כאן כתוב לבדיקת תאריך פנוי?</b>לכלה קל יותר לשאול אם התאריך פנוי מאשר לסגור מיד. ככה יותר כלות פונות, ואת סוגרת איתן בשיחה. במודעה של החבילה נשאר המשפט שלך, לסגירת חבילה לחצי כאן.</p></div>'
+  + chat('היי מירי, ראיתי את המודעה על ערב הפרשת חלה לכלה ואשמח לבדוק תאריך')},
+
+ {short:'מודעה 2', id:'ad2', name:'מודעה 2, החבילה', body:() =>
+  '<h1>מודעה 2: החבילה במחיר אחד</h1>'
+  + '<p class="lead">התמונה נוצרה בהשראת התפאורה שלך מהסרטונים. ככה המודעה תיראה בטלפון:</p>'
+  + post('img/ad-package.jpg','מודעה באדום וזהב: תפאורת חינה וחלה קלועה, וכתוב הפרשת חלה וחינה, ערב אחד, מחיר אחד',
+     'ערב הפרשת חלה לנשים וטקס חינה, באותו ערב ובמחיר אחד\nבחבילה: תפאורה מלאה באדום וזהב, תלבושות לחתן ולכלה, תלבושות למשפחה ולאורחים וטקס עם מוזיקה אותנטית\nזמרת לאירועי נשים בלבד',
+     'לסגירת חבילה לחצי כאן')
+  + '<ul class="how"><li>במסגרת המקווקוות מתחת לתמונה ייכנסו המחיר של החבילה ועד מתי הוא בתוקף, אחרי שתעני בשאלון.</li></ul>'
+  + '<p class="lead">וככה היא תיראה בסטורי, כשהמודעה ממלאת את כל המסך:</p>'
+  + '<img class="story" src="img/ad-package-story.jpg" alt="אותה מודעה בגרסה לסטורי" width="540" height="960" loading="lazy">'
+  + '<p class="hint center">למטה נשאר מקום פנוי בכוונה. שם פייסבוק ואינסטגרם מוסיפות את הכפתור לשליחת הודעה.</p>'
+  + chat('היי מירי, ראיתי את המודעה על חבילת הכלה במחיר אחד ואשמח לפרטים')},
+
+ {short:'פלייר', id:'fly', name:'הפלייר', body:() =>
+  '<h1>הפלייר החדש של חבילת הכלה</h1>'
+  + '<div class="why"><p><b>מה זה פלייר?</b>תמונה אחת שיש בה את כל הפרטים על החבילה: מה כלול, המחיר והטלפון.</p>'
+  + '<p><b>למה זה טוב?</b>כלה ששואלת אותך בוואטסאפ מה כלול, מקבלת ממך את הפלייר ורואה הכול במקום אחד. לא צריך להסביר כל פעם מחדש.</p>'
+  + '<p><b>איפה הוא יופיע?</b>שולחים אותו לכל כלה שפונה, מעלים לסטטוס בוואטסאפ, ומעלים לגוגל.</p></div>'
+  + '<img class="flyer" src="img/flyer.jpg" alt="פלייר באדום וזהב: כלה מרוקאית וכלה תימנייה, כתוב בגדול הפרשת חלה לנשים, ומתחת כל מה שהחבילה כוללת" width="900" height="1125" loading="lazy">'
+  + '<ul class="how"><li>במסגרת המקווקוות ייכנסו המחיר ועד מתי, אחרי שתעני בשאלון.</li>'
+  + '<li>הקוד למטה: כלה שמכוונת אליו את המצלמה של הטלפון מגיעה ישר לוואטסאפ שלך.</li>'
+  + '<li>הכלות בתמונה נוצרו בבינה מלאכותית, הן לא אנשים אמיתיים, ולכן לא צריך אישור מאף אחד.</li>'
+  + '<li>הלבוש המרוקאי בתמונה הוא דוגמה. בשאלון תסמני לאילו עדות יש לך תלבושות, ולפי זה נתאים את התמונות.</li>'
+  + '<li>בפלייר הקודם היה כתוב רק אפשרות לזמרת. כאן כתוב שהזמרת היא לאירועי נשים בלבד.</li></ul>'},
+
+ {short:'הקישור שלך', body:() =>
+  '<h1>הקישור לוואטסאפ שלך</h1>'
+  + '<p class="lead">שאלת מה הקישור לוואטסאפ שלך. זה הוא:</p>'
+  + '<div class="link">' + MIRI_LINK + '</div>'
+  + '<div class="why"><p><b>מה זה?</b>קישור שמי שלוחצת עליו, נפתח לה מיד צ׳אט איתך בוואטסאפ, בלי לשמור את המספר שלך.</p>'
+  + '<p><b>מה את צריכה לעשות איתו?</b>כלום. אנחנו שמים אותו במודעות, בפלייר ובגוגל. אם תרצי לתת אותו למישהי, אפשר להעתיק אותו בכפתור למטה.</p></div>'
+  + '<button type="button" class="copy" id="copy">להעתיק את הקישור</button><p class="hint" id="copied" role="status"></p>'},
+
+ {short:'מה הלאה', body:() =>
+  '<h1>מה קורה עכשיו</h1>'
+  + '<ul class="how"><li>את מאשרת כאן, או כותבת מה לשנות.</li>'
+  + '<li>את עונה על השאלון הקצר. שם שואלים על המחיר, עד מתי, התקציב ועוד כמה דברים.</li>'
+  + '<li>אביחי מחבר את הוואטסאפ שלך לדף הפייסבוק, כדי שהכפתור במודעה יגיע אלייך. בזמן החיבור יגיע אלייך קוד בוואטסאפ, ותעבירי אותו לאביחי.</li>'
+  + '<li>המודעות עולות לשבוע ניסיון, בתקציב שתאשרי מראש.</li>'
+  + '<li>אחרי שבוע בודקים יחד איזו מודעה הביאה יותר כלות שסגרו, וממשיכים איתה.</li></ul>'
+  + '<div class="why"><p><b>הסרטונים ששלחת</b>נשתמש בהם במודעות אחרי שהאנשים שמופיעים בהם יאשרו. על זה יש שאלה בשאלון.</p>'
+  + '<p><b>גוגל</b>את החבילה עם הפלייר החדש נעלה לגוגל אחרי שתאשרי.</p></div>'},
+
+ {short:'שליחה', end:true, body:() =>
+  '<h1>כמעט סיימנו</h1><p class="lead">זה מה שבחרת. אפשר ללחוץ על חזרה ולשנות.</p>'
+  + '<ul class="sum">' + S.filter(s => s.id).map(s => '<li><b>' + s.name + '</b><span>' + esc(said(s.id)) + '</span></li>').join('') + '</ul>'
+  + '<a class="lnk wa" id="send" href="' + waUrl() + '">' + WA_ICON + 'שליחה לאביחי בוואטסאפ</a>'
+  + '<p class="hint">ייפתח וואטסאפ עם ההודעה כבר כתובה. נשאר רק ללחוץ על שליחה.</p>'
+  + '<a class="lnk out" href="https://wa.me/' + AVI + '">' + WA_ICON + 'להקליט הודעה לאביחי</a>'
+  + '<p class="hint">אם יותר נוח לך לדבר, נפתח הצ׳אט עם אביחי, ושם לוחצים לחיצה ארוכה על המיקרופון.</p>'}
+];
+
+let st = {i:0, a:{}, t:{}};
+try { const v = JSON.parse(localStorage.getItem(KEY)); if (v && typeof v.i === 'number') st = Object.assign(st, v); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e) {} };
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function said(id){
+  const a = st.a[id], t = (st.t[id] || '').trim();
+  if (a === 'ok') return 'מאשרת';
+  if (a === 'fix') return t ? 'רוצה לשנות: ' + t : 'רוצה לשנות (אסביר בהקלטה)';
+  return 'עוד לא בחרתי';
+}
+function waUrl(){
+  const lines = ['אביחי, עברתי על המודעות והפלייר'].concat(S.filter(s => s.id).map(s => s.name + ': ' + said(s.id)));
+  return 'https://wa.me/' + AVI + '?text=' + encodeURIComponent(lines.join('\n'));
+}
+function part(s){
+  const a = st.a[s.id];
+  return '<div class="part"><h2>מה דעתך על ' + (s.id === 'fly' ? 'הפלייר' : 'המודעה הזאת') + '?</h2><div class="chips">'
+   + OPTS.map(([k,l]) => '<button type="button" class="chip" data-k="' + k + '" aria-pressed="' + (a === k) + '"><span class="dot" aria-hidden="true"></span>' + l + '</button>').join('')
+   + '</div><div class="fw"' + (a === 'fix' ? '' : ' hidden') + '><label class="label" for="t">מה לשנות?</label>'
+   + '<textarea class="field" id="t" enterkeyhint="done" placeholder="אפשר לכתוב כאן, או להקליט לאביחי בסוף">' + esc(st.t[s.id] || '') + '</textarea>'
+   + '<button type="button" class="donebtn" id="done">סיימתי לכתוב</button></div></div>';
+}
+
+const app = document.getElementById('app'), back = document.getElementById('back'), next = document.getElementById('next'), navin = document.getElementById('navin');
+function render(focus){
+  const s = S[st.i];
+  app.innerHTML = s.body() + (s.id ? part(s) : '');
+  document.getElementById('progT').textContent = st.i === 0 ? 'ברוכה הבאה' : s.short + ' · ' + (st.i + 1) + ' מתוך ' + S.length;
+  document.getElementById('progB').style.width = (st.i / (S.length - 1) * 100) + '%';
+  back.hidden = st.i === 0; navin.classList.toggle('one', st.i === 0);
+  next.hidden = !!s.end;
+  if (s.end) navin.classList.add('one');
+  next.textContent = st.i === 0 ? 'מתחילים' : 'הבא';
+  if (focus) { window.scrollTo(0,0); app.focus({preventScroll:true}); }
+  save();
+}
+app.addEventListener('click', e => {
+  const c = e.target.closest('.chip');
+  if (c) { const s = S[st.i]; st.a[s.id] = c.dataset.k; save();
+    app.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', b === c));
+    app.querySelector('.fw').hidden = c.dataset.k !== 'fix'; return; }
+  if (e.target.id === 'done') { const t = document.getElementById('t'); if (t) t.blur(); return; }
+  if (e.target.id === 'copy') {
+    const m = document.getElementById('copied');
+    try { navigator.clipboard.writeText('https://' + MIRI_LINK).then(() => { m.textContent = 'הקישור הועתק'; }, () => { m.textContent = 'לא הצלחתי להעתיק. אפשר ללחוץ לחיצה ארוכה על הקישור למעלה ולבחור העתקה'; }); }
+    catch(err) { m.textContent = 'לא הצלחתי להעתיק. אפשר ללחוץ לחיצה ארוכה על הקישור למעלה ולבחור העתקה'; }
+  }
+});
+app.addEventListener('input', e => { if (e.target.id === 't') { st.t[S[st.i].id] = e.target.value; save(); } });
+app.addEventListener('keydown', e => { if (e.target.id === 't' && e.key === 'Enter' && !e.shiftKey && e.isComposing === false && e.target.getAttribute('enterkeyhint') === 'done' && window.matchMedia('(pointer:coarse)').matches) { e.preventDefault(); e.target.blur(); } });
+next.addEventListener('click', () => { if (st.i < S.length - 1) { st.i++; render(true); } });
+back.addEventListener('click', () => { if (st.i > 0) { st.i--; render(true); } });
+if (st.i >= S.length) st.i = 0;
+render(false);
+}
+</script>
+</body>
+</html>
